@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+testgame/
+libs/
+tools/
+dist/*.jar
+*.log
+*.tmp
+run_out.txt
+run_err.txt
