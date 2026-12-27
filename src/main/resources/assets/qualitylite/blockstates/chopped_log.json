@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "waterlogged=false": { "model": "qualitylite:block/chopped_log" },
+    "waterlogged=true": { "model": "qualitylite:block/chopped_log" }
+  }
+}
